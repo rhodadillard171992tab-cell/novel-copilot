@@ -1,0 +1,16 @@
+{
+  "api_base": "https://api.deepseek.com/v1",
+  "api_key": "",
+  "model": "deepseek-flash",
+  "interval_sec": 120,
+  "context_chars": 3000,
+  "paragraph_length": 200,
+  "temperature": 0.9,
+  "max_tokens": 4000,
+  "min_change_chars": 10,
+  "story_notes": "",
+  "extra_instruction": "",
+  "sidebar_width": 400,
+  "dock": "right",
+  "topmost": true
+}
